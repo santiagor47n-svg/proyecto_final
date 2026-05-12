@@ -1,0 +1,9 @@
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/proyecto_alse.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/list_install_components.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/install.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/install/local.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/install/strip.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/proyecto_alse_autogen_timestamp_deps.dir
+D:/Santiago/Documents/proyecto_alse/build/Desktop_Qt_5_15_19_MinGW_32_bit-Debug/CMakeFiles/proyecto_alse_autogen.dir
